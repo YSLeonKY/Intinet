@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Intinet</string>
+    <string name="title_activity_main">Intinet</string>
+    <string name="package_name">com.leon.intinet</string>
+    <string name="custom_url_scheme">com.leon.intinet</string>
+</resources>

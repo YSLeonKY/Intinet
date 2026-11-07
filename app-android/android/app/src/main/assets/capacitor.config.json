@@ -1,0 +1,15 @@
+{
+	"appId": "com.leon.intinet",
+	"appName": "Intinet",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "http",
+		"cleartext": true,
+		"allowNavigation": [
+			"*"
+		]
+	},
+	"android": {
+		"allowMixedContent": true
+	}
+}
